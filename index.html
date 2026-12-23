@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shifa Healthcare provides medical billing, revenue cycle management, credentialing, and healthcare administrative support for US healthcare practices, with a specialty in mental health and psychiatry.">
+  <meta name="theme-color" content="#102b3f">
+  <title>Shifa Healthcare LLC | Healthcare Operations & RCM Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#102b3f;--navy2:#173e52;--teal:#3c9b8b;--mint:#dff1eb;--ink:#193342;--muted:#617681;--paper:#f7faf9;--white:#fff;--line:#e2ebe8;--gold:#d9b978}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .top{background:var(--navy);color:#dce9e8;font-size:13px;padding:9px 0}.top .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.02em;color:var(--navy);line-height:1.1}
+    .mark{width:42px;height:42px;border-radius:13px;background:var(--navy);display:grid;place-items:center;color:#a9e0d2}
+    .brand small{display:block;font:600 9px "DM Sans",sans-serif;letter-spacing:.22em;color:var(--teal);margin-top:5px}
+    .links{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;color:#47606c}.links a:hover{color:var(--teal)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:7px;background:var(--teal);color:white;font-weight:700;font-size:13px;border:1px solid var(--teal);transition:.2s}
+    .btn:hover{background:#2e8175;transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--navy);border-color:#b9cbc8}
+    .menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+    .hero{background:linear-gradient(115deg,#102b3f 0%,#173e52 65%,#225e66 100%);color:white;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(180,225,211,.17);border-radius:50%;right:-110px;top:-220px;box-shadow:0 0 0 55px rgba(180,225,211,.035),0 0 0 110px rgba(180,225,211,.025)}
+    .hero-grid{min-height:570px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;padding:76px 0;position:relative;z-index:1}
+    .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#9cdbc9}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.15;margin:0}h1{font-size:clamp(39px,5vw,62px);letter-spacing:-.045em;margin:18px 0 20px}h1 span{color:#9cdbc9}
+    .hero p{font-size:17px;color:#d4e2e5;max-width:610px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero .outline{color:white;border-color:#6c8c94}
+    .hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(220,245,239,.2);padding:28px;border-radius:15px;backdrop-filter:blur(8px);max-width:390px;justify-self:end}
+    .hero-card .big{font:800 25px Manrope,sans-serif;color:#b4e5d8;margin:0 0 10px}.hero-card p{font-size:14px;margin:0;color:#e0ecec}
+    .mini-list{margin-top:25px;display:grid;gap:14px}.mini{display:flex;align-items:center;gap:12px;color:#e5f0ee;font-size:13px}.tick{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:rgba(156,219,201,.18);color:#a9e0d2}
+    section{padding:88px 0}.section-head{max-width:690px;margin-bottom:38px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.19em;color:var(--teal);font-weight:800;margin-bottom:13px}
+    h2{font-size:clamp(30px,3.4vw,43px);letter-spacing:-.035em;color:var(--navy);margin-bottom:15px}.section-head p,.intro p{color:var(--muted);margin:0;font-size:16px}
+    .intro-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}.intro-note{background:var(--paper);padding:30px;border-left:3px solid var(--teal);border-radius:0 10px 10px 0;color:#526b75}
+    .intro-note strong{color:var(--navy);display:block;font:700 18px Manrope,sans-serif;margin-bottom:8px}
+    .services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:white;border:1px solid var(--line);padding:25px;border-radius:11px;min-height:218px;transition:.2s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 14px 35px rgba(16,43,63,.08);border-color:#b8d8cf}
+    .icon{width:43px;height:43px;border-radius:11px;background:var(--mint);display:grid;place-items:center;color:#26796d;margin-bottom:19px}
+    .card h3{font-size:17px;color:var(--navy);margin-bottom:9px}.card p{font-size:13px;color:var(--muted);margin:0}
+    .special{background:#fff}.special-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .special-panel{background:linear-gradient(140deg,#e5f3ef,#f4f8f6);padding:35px;border-radius:14px}
+    .special-panel h3{font-size:22px;color:var(--navy);margin-bottom:14px}.special-panel ul{padding:0 0 0 19px;color:#526b75;margin:0}.special-panel li{padding:6px 0}
+    .process{background:var(--navy);color:white}.process h2{color:white}.process .section-head p{color:#c4d4d7}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{border-top:1px solid #54717d;padding-top:20px}.num{font:800 13px Manrope;color:#9cdbc9;letter-spacing:.1em}.step h3{font-size:17px;margin:12px 0 8px}.step p{font-size:13px;color:#c4d4d7;margin:0}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.why{padding:22px 0;border-top:2px solid var(--mint)}.why h3{font-size:18px;color:var(--navy);margin-bottom:9px}.why p{font-size:14px;color:var(--muted);margin:0}
+    .cta{padding:65px 0;background:#eaf4f0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font-size:34px;margin:0 0 10px}.cta p{color:var(--muted);margin:0}
+    .contact{background:var(--paper)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}.contact-box{background:white;border:1px solid var(--line);padding:30px;border-radius:12px}
+    .contact-item{padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}.contact-item:last-child{border:0}.contact-item span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:4px}
+    form{display:grid;gap:13px}label{font-size:12px;font-weight:700;color:#415b66}input,textarea,select{width:100%;padding:13px;border:1px solid #d8e4e0;border-radius:6px;font:14px "DM Sans",sans-serif;background:#fff;color:var(--ink)}textarea{min-height:115px;resize:vertical}
+    footer{background:#0b2233;color:#c4d4d7;padding:35px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot strong{color:white}.foot a:hover{color:#9cdbc9}
+    .disclaimer{font-size:11px;color:#9db2b8;margin-top:18px;max-width:850px}
+    @media(max-width:850px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-grid{grid-template-columns:1fr;gap:35px;padding:65px 0}.hero-card{justify-self:start}.intro-grid,.special-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.cta-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:540px){.wrap{width:min(100% - 32px,1160px)}section{padding:65px 0}.top .wrap{font-size:11px}.cards,.why-grid,.steps{grid-template-columns:1fr}.card{min-height:0}.hero-grid{min-height:0}.hero-card{padding:22px}.cta h2{font-size:29px}}
+  </style>
+</head>
+<body>
+  <div class="top"><div class="wrap"><span>Healthcare operations & revenue cycle support</span><span>Serving healthcare practices across the United States</span></div></div>
+  <header><nav class="wrap">
+    <a class="brand" href="#home" aria-label="Shifa Healthcare home">
+      <span class="mark"><svg width="27" height="27" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4v24M4 16h24" stroke="#A9E0D2" stroke-width="4" stroke-linecap="round"/><path d="M7 7l18 18M25 7L7 25" stroke="#A9E0D2" stroke-width="1.5" opacity=".45"/></svg></span>
+      <span>SHIFA HEALTHCARE<small>LLC · PRACTICE SUPPORT</small></span>
+    </a>
+    <div class="links" id="navlinks"><a href="#about">About</a><a href="#services">Services</a><a href="#specialty">Specialties</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a></div>
+    <a class="btn nav-cta" href="#contact">Discuss Your Practice</a>
+    <button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">A dependable extension of your practice</div>
+        <h1>More focus on care.<br><span>Stronger practice support.</span></h1>
+        <p>Shifa Healthcare supports healthcare practices with revenue cycle management, medical billing, credentialing and day-to-day administrative services — with dedicated experience supporting mental health and psychiatry providers.</p>
+        <div class="actions"><a class="btn" href="#contact">Let's Talk About Your Practice</a><a class="btn outline" href="#services">Explore Our Services</a></div>
+      </div>
+      <aside class="hero-card"><div class="big">Practice support, connected.</div><p>From front-office coordination to back-office revenue cycle workflows, our team helps practices keep essential operations moving.</p>
+        <div class="mini-list"><div class="mini"><span class="tick">✓</span> Revenue cycle and billing support</div><div class="mini"><span class="tick">✓</span> Credentialing and payer follow-up</div><div class="mini"><span class="tick">✓</span> Patient coordination and administration</div></div>
+      </aside>
+    </div></section>
+
+    <section id="about"><div class="wrap intro-grid">
+      <div class="section-head"><div class="kicker">About Shifa Healthcare</div><h2>Practical support for the people behind patient care.</h2></div>
+      <div class="intro"><p>Shifa Healthcare LLC provides outsourced administrative and revenue cycle support to healthcare practices. We bring together trained team members across billing, credentialing, patient coordination and virtual practice assistance to support the operational work that keeps a practice running.</p><br><p>We work with providers and practice teams to understand their workflows, agree on clear responsibilities and provide consistent support aligned with each client's processes and requirements.</p>
+        <div class="intro-note" style="margin-top:25px"><strong>A collaborative approach</strong>We aim to be a reliable point of contact for practice operations — coordinating tasks, communicating progress and helping clients maintain visibility across their support workflows.</div>
+      </div>
+    </div></section>
+
+    <section class="services" id="services"><div class="wrap">
+      <div class="section-head"><div class="kicker">What we do</div><h2>Services across the practice lifecycle.</h2><p>Flexible support that can be aligned with your team's needs, existing systems and agreed scope of work.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">▤</div><h3>Medical Billing & RCM</h3><p>Support across revenue cycle workflows, from claim preparation and submission through follow-up and reporting.</p></article>
+        <article class="card"><div class="icon">⌕</div><h3>Credentialing & Enrollment</h3><p>Administrative support for provider enrollment, application tracking, payer communication and status follow-ups.</p></article>
+        <article class="card"><div class="icon">↗</div><h3>Denial Management & A/R</h3><p>Review and follow-up workflows to help identify claim issues, track denials and manage outstanding receivables.</p></article>
+        <article class="card"><div class="icon">▣</div><h3>Healthcare Virtual Assistance</h3><p>Remote administrative support for practice inboxes, calls, documentation coordination and daily operations.</p></article>
+        <article class="card"><div class="icon">♡</div><h3>Patient Coordination</h3><p>Appointment scheduling, patient communication, intake coordination and follow-through on administrative tasks.</p></article>
+        <article class="card"><div class="icon">✓</div><h3>Prior Authorization & VOB</h3><p>Benefits verification and authorization workflow support, including status tracking and payer follow-up.</p></article>
+        <article class="card"><div class="icon">$</div><h3>Payment Posting</h3><p>Support for posting payments and adjustments, reconciling remittances and flagging discrepancies for review.</p></article>
+        <article class="card"><div class="icon">⌗</div><h3>Medical Coding Support</h3><p>Medical coding workflow support within the agreed scope, with appropriate review by qualified personnel.</p></article>
+        <article class="card"><div class="icon">✎</div><h3>Medical Scribing</h3><p>Documentation assistance based on provider direction, practice protocols and applicable privacy requirements.</p></article>
+      </div>
+    </div></section>
+
+    <section class="special" id="specialty"><div class="wrap special-grid">
+      <div><div class="kicker">Areas of focus</div><h2>Specialized support for mental health practices.</h2><p style="color:var(--muted)">Mental health and psychiatry practices often manage distinct scheduling, documentation, authorization and payer workflows. Shifa Healthcare can align administrative and RCM support with the needs of behavioral health providers.</p><p style="color:var(--muted);margin-top:15px">We also support other healthcare specialties and can discuss the operational requirements of your practice.</p><a class="btn" style="margin-top:22px" href="#contact">Talk With Our Team</a></div>
+      <div class="special-panel"><h3>Support may include</h3><ul><li>Patient intake and appointment coordination</li><li>Insurance eligibility and benefits verification</li><li>Prior authorization tracking and follow-up</li><li>Claims, denials and accounts receivable workflows</li><li>Provider credentialing and payer enrollment coordination</li><li>Practice administration and documentation assistance</li></ul></div>
+    </div></section>
+
+    <section class="process" id="approach"><div class="wrap"><div class="section-head"><div class="kicker">How we work</div><h2>A clear process, built around your practice.</h2><p>We start by understanding your needs, then agree on a practical scope and communication rhythm.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">01 / DISCOVER</div><h3>Understand your workflow</h3><p>Discuss your practice, current processes, priorities and support requirements.</p></div>
+        <div class="step"><div class="num">02 / ALIGN</div><h3>Define the scope</h3><p>Agree on responsibilities, systems access, escalation paths and service expectations.</p></div>
+        <div class="step"><div class="num">03 / SUPPORT</div><h3>Coordinate delivery</h3><p>Assign trained team members and follow agreed procedures and communication practices.</p></div>
+        <div class="step"><div class="num">04 / REVIEW</div><h3>Maintain visibility</h3><p>Review progress, discuss issues and adjust workflows as practice needs evolve.</p></div>
+      </div>
+    </div></section>
+
+    <section><div class="wrap"><div class="section-head"><div class="kicker">Why work with Shifa</div><h2>Support that fits the way your practice works.</h2></div>
+      <div class="why-grid">
+        <div class="why"><h3>Trained support team</h3><p>Team members with experience across healthcare administration and revenue cycle workflows.</p></div>
+        <div class="why"><h3>Connected service support</h3><p>One coordinated relationship for multiple administrative and operational support needs.</p></div>
+        <div class="why"><h3>Workflow-led delivery</h3><p>Services aligned to agreed procedures, defined responsibilities and client-specific requirements.</p></div>
+      </div>
+    </div></section>
+
+    <section class="cta"><div class="wrap cta-inner"><div><div class="kicker">Let's start a conversation</div><h2>What does your practice need help with?</h2><p>Tell us about your practice and the workflows you'd like to support.</p></div><a class="btn" href="#contact">Contact Shifa Healthcare</a></div></section>
+
+    <section class="contact" id="contact"><div class="wrap contact-grid">
+      <div><div class="kicker">Contact us</div><h2>Let's discuss your practice support needs.</h2><p style="color:var(--muted)">Reach out to discuss your current workflows, service requirements or a potential working relationship.</p>
+        <div class="contact-box" style="margin-top:25px">
+          <div class="contact-item"><span>Email</span><a href="mailto:info.shifahealthcarellc@gmail.com">info.shifahealthcarellc@gmail.com</a></div>
+          <div class="contact-item"><span>Phone / WhatsApp</span><a href="https://wa.me/923201292360" target="_blank" rel="noopener">+92 320 1292360</a></div>
+          <div class="contact-item"><span>Business</span>Shifa Healthcare LLC</div>
+        </div>
+      </div>
+      <div class="contact-box"><form id="contactForm">
+        <div><label for="name">Your name</label><input id="name" name="name" required placeholder="Full name"></div>
+        <div><label for="practice">Practice / organization</label><input id="practice" name="practice" placeholder="Practice name"></div>
+        <div><label for="email">Work email</label><input id="email" name="email" type="email" required placeholder="you@practice.com"></div>
+        <div><label for="need">What support are you looking for?</label><select id="need" name="need"><option>Medical Billing & RCM</option><option>Credentialing & Enrollment</option><option>Denial Management & A/R</option><option>Healthcare Virtual Assistance</option><option>Patient Coordination</option><option>Prior Authorization & VOB</option><option>Other / Multiple services</option></select></div>
+        <div><label for="message">Tell us a little about your needs</label><textarea id="message" name="message" placeholder="Share a brief overview. Please do not include patient information or other sensitive health information."></textarea></div>
+        <button class="btn" type="submit">Prepare Email Inquiry</button>
+        <p style="font-size:11px;color:#73868d;margin:0">This form opens an email draft in your email application. It does not transmit information directly from this website.</p>
+      </form></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><div class="foot"><div><strong>SHIFA HEALTHCARE LLC</strong><br>Healthcare operations & revenue cycle support</div><div><a href="#about">About</a> &nbsp;·&nbsp; <a href="#services">Services</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></div><div>© <span id="year"></span> Shifa Healthcare LLC</div></div>
+    <p class="disclaimer">Shifa Healthcare provides administrative, billing and operational support services. Services are delivered within agreed scopes and applicable client requirements. No clinical diagnosis or treatment is provided. Clients should not submit protected health information through this public website. Any privacy, security or regulatory commitments are established through the applicable agreements and documented safeguards for each engagement.</p>
+  </div></footer>
+  <script>
+    const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit',e=>{
+      e.preventDefault();const d=new FormData(e.target);
+      const subject=encodeURIComponent('Practice support inquiry - '+(d.get('practice')||d.get('name')));
+      const body=encodeURIComponent('Name: '+d.get('name')+'\nPractice: '+d.get('practice')+'\nEmail: '+d.get('email')+'\nInterested in: '+d.get('need')+'\n\nMessage:\n'+d.get('message'));
+      window.location.href='mailto:info.shifahealthcarellc@gmail.com?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
